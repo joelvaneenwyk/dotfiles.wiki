@@ -20,3 +20,11 @@ This fixes [[feature] Implement the symlink function on Windows · Issue #18005 
 * [Handling of symlinks on Windows (Perl, MSYS2, Cygwin) - DEV Community](https://dev.to/hakonhagland/handling-of-symlinks-on-windows-perl-msys2-cygwin-52h3)
 * [File::Path - Create or remove directory trees - Perldoc Browser](https://perldoc.perl.org/File::Path)
 * [perlport - Writing portable Perl - Perldoc Browser](https://perldoc.perl.org/perlport)
+
+## Perl Development
+
+Some resources while digging into various issues with Perl.
+
+* [Download Padre, the Perl IDE](https://padre.perlide.org/download.html) - Perhaps this is good for some people but this is not the type of tool I need. It feels quite clunky and my development speed is not increased from use.
+* [VSCode as a Perl IDE - DEV Community](https://dev.to/perldean/vscode-as-a-perl-ide-3cco)
+* [IDEs (Integrated Development Environments) and Other Tools for Perl - The Perl Beginners’ Site](https://perl-begin.org/IDEs-and-tools/)
