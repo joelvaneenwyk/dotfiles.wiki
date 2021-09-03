@@ -8,6 +8,14 @@ This fixes [[feature] Implement the symlink function on Windows · Issue #18005 
 
 * `File::Spec` has been upgraded from version 3.78 to 3.80.
 
+## Progress
+
+Although this is fixed in latest Perl , it would still be good to have a version working. It would also be good for Stow to notify you clearly what does and does not work.
+
+1. Add 'Win32' override to Stow that uses a combination of [symlink for Windows by tonycoz · Pull Request #18306 · Perl/perl5](https://github.com/Perl/perl5/pull/18306/files) and [Win32_Links/Links.pm at master · Jlevens/Win32_Links](https://github.com/Jlevens/Win32_Links/blob/master/lib/Win32/Links.pm). If this approach of using Inline::C is too painful or limiting may fall back to a system call as suggested on this thread: [How to create symlink using Perl?](https://www.perlmonks.org/bare/?node_id=933175). There is also some good feedback/thoughts on [Handling of symlinks on Windows (Perl, MSYS2, Cygwin) - DEV Community](https://dev.to/hakonhagland/handling-of-symlinks-on-windows-perl-msys2-cygwin-52h3) to re-review before calling it done.
+2. Create working solution on [joelvaneenwyk/stow at win32](https://github.com/joelvaneenwyk/stow/tree/win32)
+3. Follow guidelines on [perlport - Writing portable Perl - Perldoc Browser](https://perldoc.perl.org/perlport#PLATFORMS)
+
 ## Resources
 
 * [How to create symlink using Perl?](https://www.perlmonks.org/?displaytype=print;node_id=933175;replies=1)
