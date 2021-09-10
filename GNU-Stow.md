@@ -22,6 +22,10 @@ Although this is fixed in latest Perl , it would still be good to have a version
 
 * Would be great to use [Win32::Symlink - Symlink support on Windows - metacpan.org](https://metacpan.org/pod/Win32::Symlink) or [Win32::NTFS::Symlink - Support for NTFS symlinks and junctions on Microsoft Windows - metacpan.org](https://metacpan.org/pod/Win32::NTFS::Symlink) but they both seem broken in some way or another.
 
+## TeX
+
+* [texi2dvi - Creating PDF documents from .texi files - TeX - LaTeX Stack Exchange](https://tex.stackexchange.com/questions/71604/creating-pdf-documents-from-texi-files)
+
 ## Resources
 
 * [How to create symlink using Perl?](https://www.perlmonks.org/?displaytype=print;node_id=933175;replies=1)
