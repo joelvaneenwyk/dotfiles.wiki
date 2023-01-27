@@ -4,9 +4,9 @@ I've been successfully using Docker for years and then it just stopped working s
 
 * Now have plenty of hardddrive space.
 * Uninstalled and removed all files from here:
-    "C:\ProgramData\Docker"
-    "%USERPROFILE%\AppData\Roaming\Docker"
-    "%USERPROFILE%\AppData\Roaming\DockerDesktop"
-    "%USERPROFILE%\AppData\Local\Docker"
-    "%USERPROFILE%\.docker
+    * "C:\ProgramData\Docker"
+    * "%USERPROFILE%\AppData\Roaming\Docker"
+    * "%USERPROFILE%\AppData\Roaming\DockerDesktop"
+    * "%USERPROFILE%\AppData\Local\Docker"
+    * "%USERPROFILE%\.docker
 * Reinstalled and same issue.
