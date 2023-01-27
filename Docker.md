@@ -8,5 +8,5 @@ I've been successfully using Docker for years and then it just stopped working s
     * "%USERPROFILE%\AppData\Roaming\Docker"
     * "%USERPROFILE%\AppData\Roaming\DockerDesktop"
     * "%USERPROFILE%\AppData\Local\Docker"
-    * "%USERPROFILE%\.docker
+    * "%USERPROFILE%\\.docker
 * Reinstalled and same issue.
